@@ -1,5 +1,7 @@
 # LLM GPU memory calculator
 
+**Online version (no install):** https://phantomvps.com/llm-gpu-calculator
+
 How much GPU memory does a model need to run? This small Python script (no dependencies) adds up the three parts:
 
 - **weights**: parameters x bits per weight (4-bit GGUF Q4_K_M is about 4.8 bits)
