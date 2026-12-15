@@ -18,7 +18,7 @@ MODELS = {
 }
 # effective bits per weight, including quantization scales (GGUF Q4_K_M is about 4.8)
 QUANT = {"q4": 4.8, "q5": 5.7, "q8": 8.5, "fp16": 16.0}
-GPUS = [("NVIDIA T4", 16), ("NVIDIA L4", 24), ("NVIDIA A30", 24), ("NVIDIA L40S", 48), ("NVIDIA RTX6000", 48),
+GPUS = [("NVIDIA T4", 16), ("NVIDIA L4", 24), ("NVIDIA A30", 24), ("NVIDIA L40S", 48),
         ("AMD MI210", 64), ("NVIDIA H100", 80), ("NVIDIA H200", 141)]
 OVERHEAD_GB = 1.0   # CUDA context, runtime buffers
 
