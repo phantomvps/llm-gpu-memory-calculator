@@ -41,7 +41,7 @@ These are estimates. The real number depends on the runtime (llama.cpp, Ollama, 
 
 ## Cards and memory
 
-T4 16 GB · L4 24 GB · A30 24 GB · L40S 48 GB · RTX6000 48 GB · MI210 64 GB · H100 80 GB · H200 141 GB
+T4 16 GB · L4 24 GB · A30 24 GB · L40S 48 GB · MI210 64 GB · H100 80 GB · H200 141 GB
 
 Which card for which model, with monthly server prices: [GPU server for LLMs](https://phantomvps.com/gpu-server-for-llm?ref=github). Maintained by [PhantomVPS](https://phantomvps.com/?ref=github).
 
